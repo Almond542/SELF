@@ -28,9 +28,11 @@
 - [x] Edit functionality (Placeholder added)
 
 
-## Milestone 5: Dashboard + Charts
-- [ ] Monthly summary calculations
-- [ ] Recharts integration (Pie/Bar for breakdown, Line for trend)
+## Milestone 5: Dashboard + Charts [DONE]
+- [x] Monthly summary calculations
+- [x] Recharts integration (Pie Chart for breakdown, Area Chart for trend)
+- [x] Recent transactions preview
+
 
 ## Milestone 6: Insights
 - [ ] Monthly trend analytics
