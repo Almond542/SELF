@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { NavBar } from "@/components/nav-bar";
+import { DbProvider } from "@/components/providers/db-provider";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -28,12 +29,15 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background text-foreground min-h-screen pb-24`}
       >
-        <main className="mx-auto max-w-lg px-4 pt-8">
-          {children}
-        </main>
-        <NavBar />
+        <DbProvider>
+          <main className="mx-auto max-w-lg px-4 pt-8">
+            {children}
+          </main>
+          <NavBar />
+        </DbProvider>
       </body>
     </html>
   );
 }
+
 

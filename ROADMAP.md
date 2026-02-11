@@ -1,11 +1,12 @@
 # SELF Project Roadmap
 
-## Milestone 1: Bootstrap + PWA + UI Shell (CURRENT)
-- [ ] Initialize Next.js project (App Router, TS, Tailwind)
-- [ ] Install shadcn/ui and basic components
-- [ ] Create layout with bottom navigation
-- [ ] Create placeholder pages (Home, Transactions, Insights, Settings)
-- [ ] Verify `npm run dev` and basic UX
+## Milestone 1: Bootstrap + PWA + UI Shell [DONE]
+- [x] Initialize Next.js project (App Router, TS, Tailwind)
+- [x] Install shadcn/ui and basic components
+- [x] Create layout with bottom navigation
+- [x] Create placeholder pages (Home, Transactions, Insights, Settings)
+- [x] Verify `npm run dev` and basic UX
+
 
 ## Milestone 2: DB (PGlite) + Schema + Repos + Seed
 - [ ] Set up PGlite in-browser SQLite
