@@ -3,6 +3,9 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { NavBar } from "@/components/nav-bar";
 import { DbProvider } from "@/components/providers/db-provider";
+import { AuthProvider } from "@/lib/auth/auth-context";
+import { AuthGuard } from "@/components/auth-guard";
+import { Toaster } from "@/components/ui/sonner";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -30,14 +33,21 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background text-foreground min-h-screen pb-24`}
       >
         <DbProvider>
-          <main className="mx-auto max-w-lg px-4 pt-8">
-            {children}
-          </main>
-          <NavBar />
+          <AuthProvider>
+            <AuthGuard>
+              <main className="mx-auto max-w-lg px-4 pt-8">
+                {children}
+              </main>
+              <NavBar />
+            </AuthGuard>
+          </AuthProvider>
+          <Toaster />
         </DbProvider>
       </body>
+
     </html>
   );
 }
+
 
 

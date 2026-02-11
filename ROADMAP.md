@@ -8,11 +8,12 @@
 - [x] Verify `npm run dev` and basic UX
 
 
-## Milestone 2: DB (PGlite) + Schema + Repos + Seed
-- [ ] Set up PGlite in-browser SQLite
-- [ ] Define Zod schemas and database types
-- [ ] Implement repository pattern for Transactions and Categories
-- [ ] Seed default categories
+## Milestone 2: DB (PGlite) + Schema + Repos + Seed [DONE]
+- [x] Set up PGlite in-browser SQLite
+- [x] Define Zod schemas and database types
+- [x] Implement repository pattern for Transactions and Categories
+- [x] Seed default categories
+
 
 ## Milestone 3: Auth (local) + Session
 - [ ] Create login/registration UI
