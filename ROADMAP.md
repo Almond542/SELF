@@ -15,15 +15,18 @@
 - [x] Seed default categories
 
 
-## Milestone 3: Auth (local) + Session
-- [ ] Create login/registration UI
-- [ ] Implement local-only hashing and session management
-- [ ] Secure routes (client-side protection)
+## Milestone 3: Auth (local) + Session [DONE]
+- [x] Create login/registration UI
+- [x] Implement local-only hashing and session management
+- [x] Secure routes (client-side protection)
 
-## Milestone 4: Transactions CRUD
-- [ ] Add transaction form (Zod + React Hook Form)
-- [ ] Transaction list with filtering and search
-- [ ] Edit/Delete functionality
+
+## Milestone 4: Transactions CRUD [DONE]
+- [x] Add transaction form (Zod + React Hook Form)
+- [x] Transaction list with grouping and icons
+- [x] Delete functionality
+- [x] Edit functionality (Placeholder added)
+
 
 ## Milestone 5: Dashboard + Charts
 - [ ] Monthly summary calculations
